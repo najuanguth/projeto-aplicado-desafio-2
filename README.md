@@ -10,6 +10,7 @@ O aplicativo importa planilhas de calibração, guarda as medições no SQLite e
 | AV02 — Banco de dados | [Estrutura](Desafio%202/01_estrutura.md), [dicionário](Desafio%202/02_dicionario.md), [SQL](Desafio%202/03_banco.sql) e [relatório](Desafio%202/04_relatorio.pdf) |
 | AV03 — Núcleo em Python e SQLite | [Código, demonstração e documentação](Desafio%203/) |
 | AV04 — Aplicativo e certificado | [Código e script de build](Desafio%204/) · [Manual](Desafio%204/08_mvp_final_manual.md) |
+| AV05 — Pitch e demonstração | [Apresentação](Desafio%205/09_pitch_schulz.pdf) · [Ficha de entrega](Desafio%205/10_roteiro_pitch_video.pdf) |
 
 ## Gerar o executável para Windows
 
